@@ -19,4 +19,4 @@ Statische Website für https://luma-brauerei.ch/.
 ## Ergänzung 19.10.2026
 - Basqueland-Story um Brauereidaten, Etiketten und persönliche Empfehlung erweitert (Angaben aus Besuch).
 - Friends-of-LUMA-Texte ohne implizierte Zusammenarbeit mit Basqueland.
-- Externe Links zu Rabenbräu und Basqueland ergänzt.
+- Externe Links zu Rabenbrau und Basqueland ergänzt.
